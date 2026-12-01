@@ -398,21 +398,6 @@
 </style>
 
 </head>
-<body oncontextmenu="return false;">
-<div id="entry-overlay" class="active">
-    <div class="entry-content">
-        <p class="entry-question">Are you ready to make your ears cry tears of joy?</p>
-        <div class="entry-buttons">
-            <button id="entry-yes">Yes</button>
-            <button id="entry-no">Yes</button>
-            <button id="entry-no">Yes</button>
-            <button id="entry-no">Yes</button>
-            <button id="entry-no">Yes</button>
-            <button id="entry-no">Yes</button>
-        </div>
-        <p id="entry-response"></p>
-    </div>
-</div>
 
     <audio id="bgMusic" preload="auto"></audio>
 
@@ -555,7 +540,7 @@ profiles.forEach((profile, index) => {
             </p>
 
             <div class="profile-links">
-                <a href="https://;)"
+                <a href="https://slsh.sh"
                    target="_blank"
                    rel="noopener">
                     ${profile.name}
@@ -924,10 +909,23 @@ else if (window.innerWidth < 900) {
 
     loadTrack(0);
 
-window.startBackgroundMusic = function() {
+function tryAutoplay() {
     if (musicStarted) return;
     fadeInAndPlay();
-};
+}
+
+tryAutoplay();
+
+document.addEventListener('click', function startOnInteraction() {
+    if (!musicStarted) tryAutoplay();
+    document.removeEventListener('click', startOnInteraction);
+    document.removeEventListener('touchstart', startOnInteraction);
+});
+document.addEventListener('touchstart', function startOnTouch() {
+    if (!musicStarted) tryAutoplay();
+    document.removeEventListener('click', startOnTouch);
+    document.removeEventListener('touchstart', startOnTouch);
+});
 
     (function() {
         var el = document.getElementById('text');
@@ -1091,50 +1089,6 @@ window.startBackgroundMusic = function() {
     });
 
     document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
-})();
-</script>
-<script>
-(function() {
-    const overlay = document.getElementById("entry-overlay");
-    const yes = document.getElementById("entry-yes");
-    const no = document.getElementById("entry-yes");
-    const response = document.getElementById("entry-response");
-
-    if (!overlay || !yes || !yes) return;
-
-    let entered = false;
-
-    function enterWebsite(answer) {
-        if (entered) return;
-        entered = true;
-
-
-        if (answer === "yes" && response) {
-            response.textContent = "what g";
-        }
-
-
-        if (typeof window.startBackgroundMusic === "function") {
-            window.startBackgroundMusic();
-        }
-
-
-        overlay.classList.add("closing");
-
-
-        setTimeout(function() {
-            overlay.style.display = "none";
-            overlay.classList.remove("active");
-        }, 700);
-    }
-
-    yes.addEventListener("click", function() {
-        enterWebsite("yes");
-    });
-
-    no.addEventListener("click", function() {
-        enterWebsite("yes");
-    });
 })();
 </script>
 </body></html>
