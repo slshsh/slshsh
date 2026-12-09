@@ -1,0 +1,11 @@
+The magnet contains all the data leaks previously posted on http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/
+A new CDN will come up soon.
+Backup servers are still working but will not be maintained any further.
+
+ Please seed after downloading — seeding keeps the files alive and fast for everyone.
+ 
+  Torrent (w/ trackers)
+  magnet:?xt=urn:btih:39264bf13c403723459849cd2e0d6bbd2e4746dc&xt=urn:btmh:1220582a9a27c8440da2e2742bcd83b46b5562b7c9f1f15bfdf2d483810a7d84f1bf&dn=ShinyHunters_MEGAPACK&xl=8100459315200&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.nyaa.vc%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.gmi.gd%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce
+  
+   Torrent (no trackers)
+   magnet:?xt=urn:btih:39264bf13c403723459849cd2e0d6bbd2e4746dc&xt=urn:btmh:1220582a9a27c8440da2e2742bcd83b46b5562b7c9f1f15bfdf2d483810a7d84f1bf&dn=ShinyHunters_MEGAPACK&xl=8100459315200
